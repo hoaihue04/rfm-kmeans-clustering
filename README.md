@@ -96,7 +96,7 @@ Quan hệ: `fact_sales` nối với `dim_customer` qua `customer_id`, với `dim
 
 ### Yếu tố mùa vụ (tháng 9–11)
 
-- **Năm 2010 cả bốn cụm** đều có đỉnh. **Năm 2011 chỉ còn cụm 2 và 0** (cụm 2: 83%, cụm 0: 15% doanh thu tháng 9–11), vì khách cụm 1 và 3 đã không quay lại.
+- **Năm 2010 cả bốn cụm** đều có đỉnh. **Năm 2011 chỉ còn cụm 2 và 0**  vì khách cụm 1 và 3 đã không quay lại.
 - Sản phẩm bán chạy mùa này: Regency Cakestand 3 Tier, White Hanging Heart T-Light Holder, Jumbo Bag Red Retrospot, Paper Chain Kit 50's Christmas, Assorted Colour Bird Ornament.
 
 
