@@ -96,7 +96,7 @@ Relationships: `fact_sales` joins `dim_customer` on `customer_id`, `dim_product`
 
 ### Seasonality (September–November)
 
-- **In 2010, all four clusters** peaked. **In 2011, only clusters 2 and 0 did** (cluster 2: 83%, cluster 0: 15% of September–November revenue), because customers in clusters 1 and 3 had not returned.
+- **In 2010, all four clusters** peaked. **In 2011, only clusters 2 and 0 did**, because customers in clusters 1 and 3 had not returned.
 - Best-selling products this season: Regency Cakestand 3 Tier, White Hanging Heart T-Light Holder, Jumbo Bag Red Retrospot, Paper Chain Kit 50's Christmas, Assorted Colour Bird Ornament.
 
 
