@@ -92,7 +92,7 @@ Relationships: `fact_sales` joins `dim_customer` on `customer_id`, `dim_product`
 3. **Cluster 0 is the growth opportunity.** Still buying, but only 2–3 orders so far. The goal is to move them up to cluster 2.
 4. **Cluster 1 is low value.** ~431 days without a purchase, mostly one-time buyers; 27% of customers but only ~2.6% of revenue.
 5. **27.6% of customers bought only once**, meaning roughly a quarter of customers never came back.
-6. **Market:** the UK accounts for ~83% of revenue.
+
 
 ### Seasonality (September–November)
 
